@@ -1,5 +1,6 @@
 import express from 'express';
 import Pet from './petModel';
+import asyncHandler from 'express-async-handler';
 
 const router = express.Router(); // eslint-disable-line
 
@@ -10,10 +11,10 @@ router.get('/', async (req, res) => {
 });
 
 // create a pet
-router.post('/', async (req, res) => {
+router.post('/', asyncHandler(async (req, res) => {
     const pet = await Pet(req.body).save();
     res.status(201).json(pet);
-});
+}));
 
 // Update pet
 router.put('/:id', async (req, res) => {
