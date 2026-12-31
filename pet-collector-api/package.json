@@ -11,14 +11,15 @@
     "dev": "nodemon --exec npm start"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.9",
-    "@babel/eslint-parser": "^8.1.8",
-    "@babel/node": "^8.1.5",
-    "@babel/preset-env": "^8.1.5",
+    "@babel/core": "^7.29.21",
+    "@babel/eslint-parser": "^7.29.20",
+    "@babel/node": "^7.29.17",
+    "@babel/preset-env": "^7.29.20",
     "nodemon": "^3.1.15"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "mongoose": "^9.14.2"
   }
 }
